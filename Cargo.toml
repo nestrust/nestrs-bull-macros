@@ -1,0 +1,18 @@
+[package]
+name = "nestrs-bull-macros"
+version = "0.1.1"
+edition = "2024"
+description = "Proc macros for nestrs-bull decorators."
+license = "MIT"
+exclude = ["target/", "target-*/", "*-upstream/", "**/target/", "**/target-*/"]
+repository = "https://github.com/nestrust/nestrs-bull-macros"
+homepage = "https://github.com/nestrust/nestrs-bull-macros"
+documentation = "https://docs.rs/nestrs-bull-macros"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full"] }
